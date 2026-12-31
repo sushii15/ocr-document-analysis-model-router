@@ -1,0 +1,15 @@
+fixed_frontier:
+  strategy: quality
+  allowed_models: &id001
+  - gpt-4o-mini
+  - gemini-2.0-flash
+  - claude-sonnet-4-6
+  - gpt-4o
+cost_aware:
+  strategy: cost
+  allowed_models: *id001
+  min_quality_score: 65
+balanced_v4:
+  strategy: balanced
+  allowed_models: *id001
+  min_quality_score: 65
